@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Instalar Etiqueta UNO ERP</title>
+<meta name="description" content="Extensão não oficial para o UNO ERP no Firefox: etiquetas de pedidos e solicitações de entrada da OS.">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#14203a;font:17px/1.55 Archivo,"Segoe UI",Arial,sans-serif}
+.in{max-width:1120px;margin:auto;padding:clamp(32px,6vw,72px) max(5vw,16px)}
+.top{background:#1d4ed8;color:#fff}
+.top .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 16px;text-wrap:balance}
+h2{font-size:28px;line-height:1.1;margin:0 0 24px}
+h3{margin:0 0 4px;font-size:18px}
+p{margin:0;max-width:60ch}
+.btn{display:inline-block;margin:28px 0 12px;padding:16px 28px;border-radius:8px;background:#fff;color:#1d4ed8;font-weight:800;font-size:19px;text-decoration:none}
+.btn:hover{background:#dbe6ff}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+.small{font-size:15px}
+#aviso{margin-top:16px;padding:12px 16px;border-radius:8px;background:#fde68a;color:#3b2a00;font-size:16px}
+.label{background:#fff;color:#000;padding:22px 24px;aspect-ratio:8/7;display:flex;flex-direction:column;gap:9px;font:800 clamp(12px,1.35vw,15px)/1.2 "Arial Black",Arial,sans-serif;transform:rotate(2deg);box-shadow:14px 16px 0 #1539a3}
+.label div{display:flex;justify-content:space-between;gap:12px}
+.label .cp{justify-content:flex-start;align-items:baseline}.label .cp b{font-size:1.5em}
+.label hr{width:100%;border:0;border-top:2px solid #000;margin:2px 0}
+.label .tot{margin-top:auto;border-top:2px solid #000;padding-top:10px;font-size:1.25em}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.use{background:#e8eefc}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:16px 20px;align-items:center}
+dt span{display:block;padding:8px 14px;border-radius:5px;color:#fff;font-weight:700;font-size:15px;text-align:center}
+dd{margin:0}
+kbd{font:700 15px Arial,sans-serif;white-space:nowrap}
+@media(max-width:760px){.top .in,ol{grid-template-columns:1fr}.label{font-size:12px}}
+@media(max-width:480px){dl{grid-template-columns:1fr;gap:6px}dd{margin-bottom:14px}dt span{display:inline-block}}
+</style></head><body>
+<header class="top"><div class="in">
+<div>
+<h1>Etiqueta UNO ERP para Firefox</h1>
+<p>Imprime a etiqueta do pedido aberto no UNO, junta serviço com venda e copia tudo em texto. Na OS, monta a solicitação de entrada.</p>
+<a class="btn" id="instalar" href="https://addons.mozilla.org/pt-BR/firefox/addon/uno-erp-etiqueta-easytech/">Instalar no Firefox</a>
+<p class="small">Na loja oficial de extensões da Mozilla. Firefox 140 ou mais novo, no computador.</p>
+<p id="aviso" hidden>Você não está no Firefox do computador. Abra este link nele para instalar.</p>
+</div>
+<div class="label" role="img" aria-label="Exemplo de etiqueta impressa">
+<div>NOME: CLIENTE EXEMPLO</div><div class="cp">CP: <b>123456</b></div><hr>
+<div><span>SV REINSTALAÇÃO DE S.O</span><span>159,00</span></div>
+<div><span>ADAPTADOR WIFI USB</span><span>79,00</span></div>
+<div><span>SSD 128GB SATA 3</span><span>239,00</span></div>
+<div class="tot"><span>TOTAL:</span><span>R$ 477,00</span></div>
+</div>
+</div></header>
+<section class="in"><h2>Como instalar</h2><ol>
+<li><h3>Remova a versão antiga</h3><p>Se já usa a 1.x, tire em Menu → Extensões e temas. As duas juntas dão conflito.</p></li>
+<li><h3>Clique em Instalar</h3><p>Na loja da Mozilla, clique em Adicionar ao Firefox e depois em Adicionar.</p></li>
+<li><h3>Atualize o UNO</h3><p>Aperte F5 na tela do UNO e abra um pedido. Os botões aparecem à direita do código.</p></li>
+</ol></section>
+<section class="use"><div class="in"><h2>Os botões no pedido</h2><dl>
+<dt><span style="background:#225fcd">Etiqueta</span></dt><dd>Imprime a etiqueta do pedido. Atalho: <kbd>Ctrl + Alt + E</kbd></dd>
+<dt><span style="background:#0b7358">Copiar</span></dt><dd>Botão verde só com o ícone. Copia a etiqueta em texto, pronta para colar no WhatsApp.</dd>
+<dt><span style="background:#7a3dbc">Mesclar CP</span></dt><dd>Clique no primeiro CP e depois no segundo, do mesmo cliente. Sai uma etiqueta só. Atalho: <kbd>Ctrl + Alt + M</kbd></dd>
+</dl></div></section>
+<section class="in"><h2>Os botões na OS</h2><dl>
+<dt><span style="background:#000f4b">Entrada</span></dt><dd>Copia a solicitação de entrada com loja, cliente, produto, NS, OS e responsável. Aparece só na aba Dados da OS.</dd>
+<dt><span style="background:#000f4b">Impressora</span></dt><dd>O botão pequeno ao lado imprime a mesma solicitação.</dd>
+</dl><p style="margin-top:28px">Se o produto ou o número de série estiver em branco, a extensão procura nas observações da OS. Confira sempre antes de enviar.</p></section>
+<footer class="top"><div class="in" style="display:block;padding-block:24px"><p class="small">Extensão não oficial, sem vínculo com os desenvolvedores do UNO ERP. Não coleta nem envia dados.</p></div></footer>
+<script>
+{const u=navigator.userAgent;if(!/Firefox\//.test(u)||/Android|Mobile/.test(u))document.getElementById('aviso').hidden=false}
+</script></body></html>
